@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.4](https://github.com/jdx/mise-pkg/compare/mise-pkg-store-v0.0.3...mise-pkg-store-v0.0.4) - 2026-12-19
+
+### Added
+
+- *(store)* hard-link unchanged files from opted-in stores into prefixes ([#421](https://github.com/jdx/mise-pkg/pull/421))
+
+### Fixed
+
+- *(relocate,store,nix-build)* bound descriptors in deep tree walks ([#436](https://github.com/jdx/mise-pkg/pull/436))
+- *(store)* leave leased trees untouched and count unlistable directories as unverifiable ([#430](https://github.com/jdx/mise-pkg/pull/430))
+- *(store)* keep and report objects another user owns ([#425](https://github.com/jdx/mise-pkg/pull/425))
+- *(relocate)* map suffixed store references and links into sibling objects ([#403](https://github.com/jdx/mise-pkg/pull/403))
+
+### Other
+
+- *(store,relocate)* flush the macOS device cache once per tree ([#423](https://github.com/jdx/mise-pkg/pull/423))
+- *(store)* hash only the objects GC may remove ([#419](https://github.com/jdx/mise-pkg/pull/419))
+
 ## [0.0.3](https://github.com/jdx/mise-pkg/compare/mise-pkg-store-v0.0.2...mise-pkg-store-v0.0.3) - 2026-12-19
 
 ### Added

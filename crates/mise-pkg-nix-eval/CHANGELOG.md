@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.4](https://github.com/jdx/mise-pkg/compare/mise-pkg-nix-eval-v0.0.3...mise-pkg-nix-eval-v0.0.4) - 2026-12-19
+
+### Fixed
+
+- *(nix-eval)* name the source when evaluation needs a fetch but has no fetcher ([#428](https://github.com/jdx/mise-pkg/pull/428))
+- *(nix-eval)* match anchors anywhere in a branch, like Nix ([#426](https://github.com/jdx/mise-pkg/pull/426))
+- *(nix-eval)* treat absolute path literals as inert paths ([#408](https://github.com/jdx/mise-pkg/pull/408))
+- *(nix-eval)* split on a repeated single literal as Nix does ([#414](https://github.com/jdx/mise-pkg/pull/414))
+- *(nix-eval)* allow depth 2048 for nixpkgs evaluations ([#412](https://github.com/jdx/mise-pkg/pull/412))
+- *(nix-eval)* accept a disabled __noChroot as Nix does ([#411](https://github.com/jdx/mise-pkg/pull/411))
+
 ## [0.0.3](https://github.com/jdx/mise-pkg/compare/mise-pkg-nix-eval-v0.0.2...mise-pkg-nix-eval-v0.0.3) - 2026-12-19
 
 ### Added

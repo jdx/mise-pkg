@@ -7,6 +7,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.4](https://github.com/jdx/mise-pkg/compare/mise-pkg-nix-build-v0.0.3...mise-pkg-nix-build-v0.0.4) - 2026-12-19
+
+### Added
+
+- *(nix-build)* recover macOS store directories once their builder is gone ([#438](https://github.com/jdx/mise-pkg/pull/438))
+- *(nix-build)* record and replay local builds on macOS ([#427](https://github.com/jdx/mise-pkg/pull/427))
+- *(nix-build)* reuse relocated dev shell inputs on macOS ([#432](https://github.com/jdx/mise-pkg/pull/432))
+- *(relocate)* verify relocated prefixes on macOS ([#429](https://github.com/jdx/mise-pkg/pull/429))
+- *(nix-build)* plan packages and resolve imports with evaluation-time fetches ([#417](https://github.com/jdx/mise-pkg/pull/417))
+- *(nix-build)* build uncached development shell inputs locally ([#404](https://github.com/jdx/mise-pkg/pull/404))
+
+### Fixed
+
+- *(relocate,nix-build)* follow-ups to macOS reuse and signing ([#435](https://github.com/jdx/mise-pkg/pull/435))
+- *(relocate,store,nix-build)* bound descriptors in deep tree walks ([#436](https://github.com/jdx/mise-pkg/pull/436))
+- *(nix-build)* treat store paths with long names as text, like Nix ([#420](https://github.com/jdx/mise-pkg/pull/420))
+- *(relocate)* map suffixed store references and links into sibling objects ([#403](https://github.com/jdx/mise-pkg/pull/403))
+- *(nix-eval)* accept a disabled __noChroot as Nix does ([#411](https://github.com/jdx/mise-pkg/pull/411))
+
+### Other
+
+- *(nix-build)* real-project scoreboard against official Nix ([#441](https://github.com/jdx/mise-pkg/pull/441))
+- *(nix-build)* sweep a fixed sample of nixpkgs against Nix 2.36 ([#409](https://github.com/jdx/mise-pkg/pull/409))
+- *(nix-build)* compare import from derivation in the real-flake harness ([#400](https://github.com/jdx/mise-pkg/pull/400))
+
 ## [0.0.3](https://github.com/jdx/mise-pkg/compare/mise-pkg-nix-build-v0.0.2...mise-pkg-nix-build-v0.0.3) - 2026-12-19
 
 ### Added
